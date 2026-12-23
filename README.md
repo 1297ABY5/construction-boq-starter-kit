@@ -95,6 +95,6 @@ Contributions from anywhere in the world are welcome: better wording, translatio
 
 <sub>
 
-**Want the full Excel/PDF toolkit?** These starters cover the essentials. From [Rustic Ridge](https://rusticridge.gumroad.com): the paid [Construction & Interiors BOQ, Costing & Project Control Toolkit](https://rusticridge.gumroad.com/l/construction-boq-toolkit/LAUNCH25), also available on [Payhip](https://payhip.com/b/Rc758). Use code `LAUNCH25` for 25% off.
+**Want the full Excel/PDF toolkit?** These starters cover the essentials. From [Rustic Ridge](https://rusticridge.gumroad.com?utm_source=github&utm_medium=readme&utm_campaign=construction-boq-starter-kit): the paid [Construction & Interiors BOQ, Costing & Project Control Toolkit](https://rusticridge.gumroad.com/l/construction-boq-toolkit/LAUNCH25?utm_source=github&utm_medium=readme&utm_campaign=construction-boq-starter-kit), also available on [Payhip](https://payhip.com/b/Rc758?utm_source=github&utm_medium=readme&utm_campaign=construction-boq-starter-kit). Use code `LAUNCH25` for 25% off.
 
 </sub>
