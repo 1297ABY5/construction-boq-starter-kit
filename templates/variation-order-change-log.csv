@@ -1,0 +1,7 @@
+VO ID,Date Raised,Requested By,Description,Cost Impact USD,Schedule Impact Days,Status,Approved By,Approval Date
+VO-001 (EXAMPLE),2026-03-04,Client,Upgrade reception desk finish from laminate to timber veneer,950,3,Approved,Client project lead,2026-03-07
+VO-002 (EXAMPLE),2026-03-10,Site team,Additional floor levelling found after strip-out (concealed condition),1280,2,Approved,Client project lead,2026-03-12
+VO-003 (EXAMPLE),2026-03-15,Client,Add four extra double socket outlets in meeting room,260,0,Pending approval,,
+VO-004 (EXAMPLE),2026-03-18,Designer,Change wall paint colour in open-plan area (material already ordered),410,1,Rejected,Client project lead,2026-03-20
+VO-005 (EXAMPLE),2026-03-22,Client,Omit loose furniture allowance from contractor scope (credit),-6400,0,Submitted,,
+VO-006 (EXAMPLE),2026-03-25,Subcontractor,Relocate ceiling access panels to suit revised services layout,180,1,Draft,,

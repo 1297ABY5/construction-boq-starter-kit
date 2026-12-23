@@ -1,0 +1,13 @@
+Item Code,Trade/Division,Description,Unit,Quantity,Material Unit Cost USD,Labor Unit Cost USD,Line Subtotal USD,Waste %,Total Line Cost USD,Notes
+A-01,Preliminaries & site setup,"Site protection, temporary partitions and floor protection",item,1,450,650,1100.00,0,1100.00,EXAMPLE ROW - delete before use
+B-01,Demolition & strip-out,Remove existing non-structural partitions and finishes,m2,85,1.5,9,892.50,5,898.88,EXAMPLE ROW - check disposal fees separately
+C-01,Flooring,"Porcelain floor tiles, supply and lay, incl. adhesive and grout",m2,120,32,18,6000.00,10,6384.00,EXAMPLE ROW - waste covers cuts and breakage
+C-02,Flooring,Skirting boards to match flooring,lm,64,7,4,704.00,8,739.84,EXAMPLE ROW
+D-01,Walls & partitions,"Gypsum board partition, metal stud, both sides boarded",m2,60,22,16,2280.00,10,2412.00,EXAMPLE ROW
+E-01,Painting & decorating,"Emulsion paint to walls, primer plus two coats",m2,310,2.2,4.5,2077.00,5,2111.10,EXAMPLE ROW
+F-01,Joinery & fit-out,"Reception desk, custom made, laminate finish",item,1,1800,700,2500.00,5,2590.00,EXAMPLE ROW - confirm specification drawing
+G-01,Ceilings,Suspended acoustic ceiling tiles incl. grid,m2,95,26,12,3610.00,8,3807.60,EXAMPLE ROW
+H-01,Electrical,"LED light fittings, supply and install, incl. wiring to existing circuit",no.,42,38,22,2520.00,3,2567.88,EXAMPLE ROW
+H-02,Electrical,"Double socket outlets, supply and install",no.,30,14,18,960.00,3,972.60,EXAMPLE ROW
+I-01,Plumbing & sanitary,"Wash basin incl. mixer tap and waste, supply and install",no.,4,210,95,1220.00,2,1236.80,EXAMPLE ROW
+J-01,FF&E,Loose furniture allowance (placeholder sum),item,1,6000,400,6400.00,0,6400.00,EXAMPLE ROW - provisional sum until FF&E schedule is final
