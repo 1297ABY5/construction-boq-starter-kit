@@ -91,6 +91,10 @@ Contributions from anywhere in the world are welcome: better wording, translatio
 
 [MIT](LICENSE) © 2026 Rustic Ridge. Use, adapt and share freely, including commercially. Templates are not engineering, quantity surveying, legal or financial advice.
 
+## Free printable companion
+
+Before your estimators spend time on quantity takeoff and pricing, it helps to decide whether the tender is worth bidding on. The free [Bid/No-Bid Decision Checklist (Tender & RFP)](https://rusticridge.gumroad.com/l/free-bid-no-bid-checklist?utm_source=github&utm_medium=readme&utm_campaign=free_checklist) is a 2-page PDF ($0) for that earlier decision. It uses 5 knockout checks and 12 weighted criteria, then records GO, CONDITIONAL or NO-GO. If you decide to price the work, continue with the [pre-tender BOQ audit checklist](checklists/pre-tender-boq-audit-checklist.md) in this repo. The checklist is a quick-start companion. The full Tender & RFP Bid-Winning Operating System is one of the 10 toolkits in the [$149 All-Access Bundle](https://rusticridge.gumroad.com/l/all-access-bundle?utm_source=github&utm_medium=readme&utm_campaign=construction-boq-starter-kit).
+
 ---
 
 <sub>
